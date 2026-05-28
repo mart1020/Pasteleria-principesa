@@ -1,0 +1,251 @@
+/* Configuración de Colores y Fuentes */
+:root {
+    --rosa-pastel: #b9094a;
+    --rojo-dulce: #df2a2a;
+    --celeste-suave: #63cdda;
+    --fondo-crema: #fffbfb;
+    --texto-oscuro: #3d3d3d;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--fondo-crema);
+    color: var(--texto-oscuro);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* Tipografía Especial */
+.logo-font, .section-title {
+    font-family: 'Dancing Script', cursive;
+    color: var(--rojo-dulce);
+}
+
+.section-title {
+    font-size: 3.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Navegación */
+.navbar {
+    border-bottom: 3px solid var(--rosa-pastel);
+}
+
+.nav-link {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--rojo-dulce) !important;
+}
+
+/* Carrusel (Solo en index.html) */
+.carousel-item img {
+    height: 70vh;
+    object-fit: cover;
+    filter: brightness(0.9);
+}
+
+/* Tarjetas de Productos y Ofertas */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Botones */
+.btn-primary {
+    background-color: var(--rojo-dulce);
+    border: none;
+    padding: 10px 20px;
+}
+
+.btn-primary:hover {
+    background-color: #cf5555;
+}
+
+.btn-outline-primary {
+    color: var(--rojo-dulce);
+    border-color: var(--rojo-dulce);
+}
+
+.btn-outline-primary:hover, .btn-outline-primary.active {
+    background-color: var(--rojo-dulce);
+    border-color: var(--rojo-dulce);
+    color: white;
+}
+
+.btn-success {
+    background-color: #25d366; 
+    border: none;
+}
+
+/* Carrito y Modal */
+#cart-count {
+    font-size: 0.75rem;
+    padding: 0.4em 0.6em;
+}
+
+.modal-content {
+    border-radius: 20px;
+    border: none;
+}
+
+.modal-header {
+    background-color: var(--rosa-pastel);
+    color: white;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+/* Footer */
+footer {
+    background-color: #2d3436;
+    border-top: 5px solid var(--rojo-dulce);
+}
+
+footer a {
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: var(--rosa-pastel) !important;
+}
+
+
+
+/* Estilos del Contador Regresivo */
+.timer-box {
+    background: white;
+    border: 2px solid var(--rosa-pastel);
+    border-radius: 10px;
+    padding: 10px;
+    min-width: 70px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.timer-box span {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: bold;
+    line-height: 1;
+    color: var(--rojo-dulce);
+}
+
+.timer-box small {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: #888;
+}
+
+#segundos {
+    color: #e66767; 
+}
+
+
+.animate-fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.page-item .btn:disabled {
+    border-color: #ddd;
+    color: #aaa;
+    cursor: not-allowed;
+}
+/*Fondo inicio*/
+
+
+
+/*Fondo productos*/
+
+.fondo-producto {
+    background-image: url('asset/img/fondo productos.png'); /* Ruta a la imagen descargada */
+    background-color: rgba(248, 248, 248, 0.397); 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover; /* Cubre todo el ancho y alto */
+}
+
+
+/*Fondo ofertas*/
+.fondo-oferta {
+    background-image: url('asset/img/fondo ofertas.png'); /* Ruta a la imagen descargada */
+    background-color: rgba(248, 248, 248, 0.397); 
+    background-attachment: fixed; /* Efecto parallax/fixed */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover; /* Cubre todo el ancho y alto */
+}
+
+
+
+/*SECCION CONTACTO*/
+
+
+.section-contacto-bg {
+    
+    background-image: url('asset/img/fondo contactopasteleria.jpg'); 
+    background-attachment: fixed; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    min-height: 600px; 
+}
+
+/* Capa de color semitransparente para que la imagen no distraiga tanto */
+.overlay-contacto {
+    background-color: rgba(255, 251, 251, 0.288); 
+    width: 100%;
+    height: 100%;
+    padding: 80px 0; 
+}
+
+/* Ajuste para móviles */
+@media (max-width: 768px) {
+    .section-contacto-bg {
+        background-attachment: scroll; 
+    }
+}
+
+
+
+
+/* Responsive para Celulares */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 2.5rem;
+    }
+    
+    .carousel-item img {
+        height: 40vh;
+    }
+
+    .card-img-top {
+        height: 200px;
+    }
+    
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+}
